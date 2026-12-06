@@ -6,6 +6,6 @@
     "code-runner.saveFileBeforeRun": true,
     "code-runner.clearPreviousOutput": true,
     "code-runner.executorMap": {
-        "cpp": "cd $dir && C:\\Users\\XJX723\\tools\\mingw64\\bin\\g++.exe -std=c++17 $fileName -o $fileNameWithoutExt.exe && .\\$fileNameWithoutExt.exe"
+        "cpp": "cd $dir && C:\\Users\\XJX723\\tools\\mingw64\\bin\\g++.exe -std=c++17 -static $fileName -o $fileNameWithoutExt.exe && .\\$fileNameWithoutExt.exe"
     }
 }
