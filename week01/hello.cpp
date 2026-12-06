@@ -1,6 +1,7 @@
 #include <iostream>
+using namespace std;
 
 int main() {
-    std::cout << "Hello, cpp-practise!" << std::endl;
+    cout << "Programming in Cpp is fun!" << endl;
     return 0;
 }
