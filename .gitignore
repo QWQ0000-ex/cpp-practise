@@ -1,8 +1,8 @@
-﻿*.exe
+*.exe
 *.o
 *.obj
 *.out
-.vscode/
+*.stackdump
 .idea/
 Thumbs.db
 .DS_Store
